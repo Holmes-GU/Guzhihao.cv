@@ -20,7 +20,9 @@
 - 2012.9 - 2016.9 &nbsp;                 UJS,  School of Science.
 
 ## Publications
-### Topic5: &nbsp; Human-Robot Interaction
+### Topic5: &nbsp; Cognitive Robot 
+
+# Human-Robot Interaction
 
 * ***Zhihao Gu***,
 
