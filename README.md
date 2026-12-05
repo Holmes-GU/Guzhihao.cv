@@ -26,9 +26,13 @@
 
 * ***Zhihao Gu***,
 
+* ***Zhihao Gu***,
 
 ### Topic4: &nbsp; Vision for Robotics
-#### Robot Manipulation
+#### Dynamic Manipulation
+* ***Zhihao Gu***,
+
+#### Static Manipulation
 
 * ***Zhihao Gu***, _Ming Yang_, _Lin Wang_. _Learning Mixture of Experts with Interpretable Action-Primitive Guidance for Multi-Task Robot Manipulation_. *IEEE Transactions on Robot Learning, 2026*
 
