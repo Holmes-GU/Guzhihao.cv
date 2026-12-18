@@ -34,7 +34,7 @@
 
 #### Static Manipulation
 
-* ***Zhihao Gu***, _Ming Yang_, _Lin Wang_. _Learning Mixture of Experts with Interpretable Action-Primitive Guidance for Multi-Task Robot Manipulation_. *IEEE Transactions on Robot Learning, 2026*
+* ***Zhihao Gu***, _Ming Yang_, _Lin Wang_. _Learning Mixture of Experts with Interpretable Action-Primitive Guidance for Multi-Task Robot Manipulation_. *IEEE Transactions on Robot Learning (T-RL), 2026*
 
 * ***Zhihao Gu***, _Lin Wang_. _LiMoDE: Rethinking Lifelong Robot Manipulation from a Mixture-of-Dynamic-Experts Perspective_. *IEEE Robotics and Automation Letters (RA-L), 2026*. (will be presented at the IEEE International Conference on Robotics and Automation (ICRA) 2027)
 
